@@ -42,6 +42,7 @@ h3 { font-size: 1.02rem; }
 .nav-links a { display: block; padding: 13px 15px; color: #e8f4ec; text-decoration: none; font-size: .95rem; transition: background .2s ease, color .2s ease; }
 .nav-links a:hover, .nav-links a:focus-visible { background: #347357; color: white; }
 .page-layout { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 24px; padding-block: 34px 46px; align-items: start; }
+#main:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
 .recipe { min-width: 0; display: grid; gap: 24px; }
 .recipe-hero {
   min-height: 332px;
