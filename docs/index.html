@@ -35,6 +35,10 @@
             background: repeating-conic-gradient(#234bd5 0deg 4deg, transparent 4deg 10deg);
             mask: radial-gradient(circle, transparent 20%, black 20.5%);
         }
+        @media (max-width: 650px) {
+            main { grid-template-columns: 1fr; }
+            .sun { width: 8rem; grid-row: 1; }
+        }
     </style>
 </head>
 <body>
