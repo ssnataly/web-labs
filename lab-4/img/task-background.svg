@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+  <defs>
+    <pattern id="paper" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#789c93" opacity=".24"/>
+    </pattern>
+  </defs>
+  <path d="M0 0h1440v960H0z" fill="#dfeae5"/>
+  <path d="M0 0h1440v960H0z" fill="url(#paper)"/>
+  <path d="M0 655C192 568 293 633 366 786S543 957 708 960H0Z" fill="#b5cec2"/>
+  <path d="M1440 0v386c-198 50-247-118-382-112S865 167 879 0Z" fill="#bad1c5"/>
+  <g fill="none" stroke="#91b4a4" stroke-width="2">
+    <circle cx="1326" cy="83" r="175"/>
+    <circle cx="1326" cy="83" r="217"/>
+    <circle cx="1326" cy="83" r="259"/>
+    <circle cx="84" cy="866" r="137"/>
+    <circle cx="84" cy="866" r="173"/>
+    <circle cx="84" cy="866" r="209"/>
+  </g>
+</svg>

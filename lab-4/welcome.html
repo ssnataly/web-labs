@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Добро пожаловать</title>
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="welcome-page">
+  <main>
+    <h1>Добро пожаловать</h1>
+    <p><time id="today" datetime="2026-12-25">Сегодня</time> я начал изучать язык разметки <strong>HTML</strong> и каскадные таблицы стилей <strong>CSS</strong>.</p>
+    <nav aria-label="Задания практической работы">
+      <a href="signs.html">Дорожные знаки</a>
+      <a href="404_page.html">Страница 404</a>
+      <a href="todo_list.html">Список дел</a>
+    </nav>
+  </main>
+  <script>
+    const now = new Date();
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, '0');
+    const day = String(now.getDate()).padStart(2, '0');
+    document.getElementById('today').dateTime = [year, month, day].join('-');
+  </script>
+</body>
+</html>

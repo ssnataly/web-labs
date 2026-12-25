@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M52 0H0V52" fill="none" stroke="#cbdbe3" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="#eef4f7"/>
+      <stop offset=".48" stop-color="#eef4f7" stop-opacity=".96"/>
+      <stop offset=".77" stop-color="#eef4f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="#eef4f7" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#grid)" d="M0 0h1600v1000H0z"/>
+  <g transform="translate(825 80)" fill="none" stroke="#b6ccd8" stroke-width="2">
+    <path d="M0 214 285 50 705 293 705 686 427 846 0 600Z"/>
+    <path d="m0 600 285-164 420 250M285 50v386M110 149v392M426 132v392M568 214v392"/>
+    <path d="M0 344 427 590 705 430M0 474 427 720 705 560"/>
+  </g>
+  <g transform="translate(895 208)" stroke="#497b91" stroke-width="2.5" stroke-linejoin="round">
+    <path d="m0 251 280-161 345 198-280 163z" fill="#dbe8ed"/>
+    <path d="m103 170 184-106 112 65-184 106z" fill="#f3f8fa"/>
+    <path d="M103 170v166l112 65V235z" fill="#a9c5d1"/>
+    <path d="M215 235v166l184-106V129z" fill="#84a9bb"/>
+    <path d="m275 201 104-60 153 89-104 60z" fill="#f3f8fa"/>
+    <path d="M275 201v123l153 89V290z" fill="#b9d1da"/>
+    <path d="M428 290v123l104-60V230z" fill="#8bb1bf"/>
+    <g fill="#eaf3f7" stroke-width="1.5">
+      <path d="m123 216 27 16v36l-27-16zm49 28 27 16v36l-27-16zm-49 57 27 16v20l-27-16zm49 28 27 16v20l-27-16z"/>
+      <path d="m237 253 28-16v37l-28 16zm48-28 28-16v37l-28 16zm48-28 28-16v37l-28 16z"/>
+      <path d="m293 237 29 17v29l-29-17zm47 27 29 17v29l-29-17zm47 27 29 17v29l-29-17z"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#28748a" stroke-width="2.5" stroke-dasharray="8 8">
+    <path d="M1590 745 1347 885 1110 748 920 858"/>
+  </g>
+  <circle cx="1347" cy="885" r="13" fill="#28748a"/>
+  <circle cx="1347" cy="885" r="5" fill="#eef4f7"/>
+  <path fill="url(#fade)" d="M0 0h1600v1000H0z"/>
+</svg>
