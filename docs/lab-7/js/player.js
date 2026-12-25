@@ -51,8 +51,8 @@ function updateProgress() {
 
 function syncControls() {
   const playing = !audio.paused && !audio.ended;
-  playIcon.hidden = playing;
-  pauseIcon.hidden = !playing;
+  playIcon.toggleAttribute('hidden', playing);
+  pauseIcon.toggleAttribute('hidden', !playing);
   playButton.setAttribute('aria-label', playing ? 'Приостановить' : 'Воспроизвести');
 
   [...albumButtons, ...queueList.querySelectorAll('button[data-track]')].forEach(button => {
