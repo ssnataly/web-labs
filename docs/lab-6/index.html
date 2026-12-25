@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный макет страницы курса по frontend-разработке с программой и интерактивным прогрессом.">
+  <title>Frontend-разработка с нуля — КодСфера</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/course.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span>
+        КодСфера
+      </a>
+      <nav aria-label="Основная навигация">
+        <ul class="nav-links">
+          <li><a href="#skills">Навыки</a></li>
+          <li><a href="#program">Программа</a></li>
+          <li><a href="#teacher">Преподаватель</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+        </ul>
+      </nav>
+      <a class="header-action" href="#enrollment">Записаться <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="shell main-layout" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="course-title">
+      <div class="hero-copy">
+        <h1 id="course-title">Frontend-<br>разработка<br><span>с нуля</span></h1>
+        <p>Освойте HTML, CSS и JavaScript, создайте первый современный веб-интерфейс и опубликуйте проект на GitHub Pages.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#enrollment">Записаться на курс <span aria-hidden="true">→</span></a>
+          <a class="button button-light" href="#program">Программа курса</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/workspace.jpg" alt="Ноутбук с редактором кода на рабочем столе разработчика">
+      </figure>
+    </section>
+
+    <dl class="course-stats" aria-label="Формат курса">
+      <div><dt>8 недель</dt><dd>Длительность</dd></div>
+      <div><dt>38 уроков</dt><dd>Практика и теория</dd></div>
+      <div><dt>5 модулей</dt><dd>От HTML до проекта</dd></div>
+      <div><dt>1 проект</dt><dd>Сайт в портфолио</dd></div>
+    </dl>
+
+    <div class="course-overview">
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Чему вы научитесь</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>
+            <h3>HTML5</h3><p>Размечать и организовывать содержимое.</p>
+          </article>
+          <article class="skill-card">
+            <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 8 8-5 8 5-8 5-8-5Zm0 4 8 5 8-5M4 16l8 5 8-5"/></svg>
+            <h3>CSS3</h3><p>Создавать выразительные и плавные интерфейсы.</p>
+          </article>
+          <article class="skill-card">
+            <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m8 16 3-4-3-4m6 8h3"/></svg>
+            <h3>JavaScript</h3><p>Добавлять действия и реакции на события.</p>
+          </article>
+          <article class="skill-card">
+            <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="13" height="10" rx="1"/><path d="M7 17h4m-2-4v4"/><rect x="14" y="10" width="7" height="11" rx="1"/></svg>
+            <h3>Адаптивность</h3><p>Верстать для телефона и большого экрана.</p>
+          </article>
+          <article class="skill-card">
+            <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="6" r="2"/><path d="M7 7v10m10-9c0 5-3 6-10 6"/></svg>
+            <h3>Git и GitHub</h3><p>Вести версии и публиковать свои работы.</p>
+          </article>
+          <article class="skill-card">
+            <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14-2h1m3 0h1m-4 8 2 2 5-5"/></svg>
+            <h3>Итоговый сайт</h3><p>Объединять навыки в законченном проекте.</p>
+          </article>
+        </div>
+      </section>
+      <aside class="purchase-card" aria-labelledby="purchase-title">
+        <h2 id="purchase-title">Доступ к курсу</h2>
+        <div class="price-row"><strong>4 990 <span>₽</span></strong><del>6 500 ₽</del><span class="discount">−23%</span></div>
+        <p class="purchase-note">Демонстрационная стоимость</p>
+        <a class="button button-primary purchase-action" href="#enrollment">Записаться на курс <span aria-hidden="true">→</span></a>
+        <ul class="included">
+          <li>Все 38 уроков и практические задания</li>
+          <li>Пять последовательных модулей</li>
+          <li>Работа над собственным сайтом</li>
+          <li>Материалы для самостоятельного изучения</li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="learning-layout">
+      <section class="program-section" id="program" aria-labelledby="program-title">
+        <h2 id="program-title">Программа курса</h2>
+        <div class="progress-panel">
+          <div class="progress-heading">
+            <h3>Ваш прогресс</h3>
+            <output id="progress-value" for="module-1 module-2 module-3 module-4 module-5" aria-live="polite">0 из 5 · 0%</output>
+          </div>
+          <div class="progress-track" id="course-progress" role="progressbar" aria-label="Прогресс по модулям курса" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress-fill"></div>
+          </div>
+          <p>Отмечайте изученные модули, чтобы заполнить шкалу.</p>
+        </div>
+        <ol class="modules">
+          <li class="module">
+            <details>
+              <summary><span class="module-number">1</span><span class="module-name">Введение в веб-разработку</span><span class="lesson-count">6 уроков</span></summary>
+              <p>Как работает веб, HTTP, настройка редактора и работа с DevTools.</p>
+            </details>
+            <label class="module-check" for="module-1"><input type="checkbox" id="module-1" data-module aria-label="Готово: модуль 1: Введение в веб-разработку"><span>Готово</span></label>
+          </li>
+          <li class="module">
+            <details>
+              <summary><span class="module-number">2</span><span class="module-name">HTML5 и семантическая разметка</span><span class="lesson-count">8 уроков</span></summary>
+              <p>Структура документа, заголовки, ссылки, изображения, формы и семантические элементы.</p>
+            </details>
+            <label class="module-check" for="module-2"><input type="checkbox" id="module-2" data-module aria-label="Готово: модуль 2: HTML5 и семантическая разметка"><span>Готово</span></label>
+          </li>
+          <li class="module">
+            <details>
+              <summary><span class="module-number">3</span><span class="module-name">CSS3 и адаптивный дизайн</span><span class="lesson-count">10 уроков</span></summary>
+              <p>Селекторы, каскадность, Flexbox, Grid, медиа-запросы и CSS-эффекты.</p>
+            </details>
+            <label class="module-check" for="module-3"><input type="checkbox" id="module-3" data-module aria-label="Готово: модуль 3: CSS3 и адаптивный дизайн"><span>Готово</span></label>
+          </li>
+          <li class="module">
+            <details>
+              <summary><span class="module-number">4</span><span class="module-name">Основы JavaScript</span><span class="lesson-count">8 уроков</span></summary>
+              <p>Переменные, функции, DOM, обработчики событий и проверка пользовательского ввода.</p>
+            </details>
+            <label class="module-check" for="module-4"><input type="checkbox" id="module-4" data-module aria-label="Готово: модуль 4: Основы JavaScript"><span>Готово</span></label>
+          </li>
+          <li class="module">
+            <details>
+              <summary><span class="module-number">5</span><span class="module-name">Итоговый проект</span><span class="lesson-count">6 уроков</span></summary>
+              <p>Вёрстка собственной страницы, проверка доступности и публикация на GitHub Pages.</p>
+            </details>
+            <label class="module-check" for="module-5"><input type="checkbox" id="module-5" data-module aria-label="Готово: модуль 5: Итоговый проект"><span>Готово</span></label>
+          </li>
+        </ol>
+      </section>
+
+      <section class="teacher-section" id="teacher" aria-labelledby="teacher-title">
+        <h2 id="teacher-title">Преподаватель</h2>
+        <div class="teacher-card">
+          <div class="teacher-details">
+            <figure class="teacher-photo">
+              <img src="images/instructor.jpg" alt="Иллюстративный портрет преподавателя курса">
+            </figure>
+            <div>
+              <h3>Алексей Воронов</h3>
+              <p>Frontend-разработка</p>
+              <span class="demo-label">Учебный профиль</span>
+            </div>
+          </div>
+          <p>В программе — практические примеры, объяснение принципов вёрстки и работа над цельным проектом от первой строки HTML до публикации.</p>
+          <blockquote>«Сначала разбираемся, как устроена страница, затем превращаем знания в рабочий интерфейс».</blockquote>
+        </div>
+      </section>
+    </div>
+
+    <section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
+      <div class="section-heading">
+        <h2 id="reviews-title">Отзывы студентов</h2>
+        <p>Демонстрационные примеры</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review">
+          <blockquote>«Разделы идут последовательно. После основ HTML становится проще разобраться в сетках и адаптивной вёрстке».</blockquote>
+          <p class="review-author">Мария · начинающий разработчик</p>
+        </article>
+        <article class="review">
+          <blockquote>«Больше всего понравилось, что каждый модуль заканчивается практикой. Получается видеть результат сразу».</blockquote>
+          <p class="review-author">Иван · студент</p>
+        </article>
+        <article class="review">
+          <blockquote>«Итоговый проект объединяет всё: разметку, стили, JavaScript и публикацию на GitHub».</blockquote>
+          <p class="review-author">Елена · изучает веб-дизайн</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="enrollment" id="enrollment" aria-labelledby="enrollment-title">
+      <div>
+        <h2 id="enrollment-title">Начните с первого модуля</h2>
+        <p>Познакомьтесь с программой и попробуйте демо-запись на курс.</p>
+      </div>
+      <div class="enrollment-action">
+        <button class="button button-primary" type="button" id="enroll-button">Попробовать запись <span aria-hidden="true">→</span></button>
+        <p id="enrollment-result" role="status">Учебный интерфейс без оплаты.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span> КодСфера</a>
+      <nav aria-label="Навигация в подвале">
+        <ul class="nav-links">
+          <li><a href="#program">Программа</a></li>
+          <li><a href="#teacher">Преподаватель</a></li>
+          <li><a href="#top">В начало ↑</a></li>
+        </ul>
+      </nav>
+      <p>Учебная страница · Практическая работа № 6</p>
+    </div>
+  </footer>
+</body>
+</html>
