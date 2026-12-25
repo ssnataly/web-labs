@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Наталья · Моя первая веб-страница</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #eef2ff;
+            color: #17233c;
+            font: 1.15rem/1.5 system-ui, sans-serif;
+        }
+        main {
+            max-width: 62rem;
+            min-height: 100svh;
+            margin: auto;
+            padding: clamp(1.5rem, 6vw, 4rem);
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            align-content: center;
+            align-items: center;
+            gap: 2rem;
+        }
+        h1 {
+            margin: 0 0 1.5rem;
+            font: normal clamp(3rem, 10vw, 6.8rem)/1 Georgia, serif;
+            letter-spacing: -0.06em;
+        }
+        p { max-width: 26rem; margin: 0; }
+        .sun {
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: repeating-conic-gradient(#234bd5 0deg 4deg, transparent 4deg 10deg);
+            mask: radial-gradient(circle, transparent 20%, black 20.5%);
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div>
+            <h1>Наталья</h1>
+            <p>Привет! Это моя первая веб-страница. Здесь я учусь работать с HTML и CSS.</p>
+        </div>
+        <div class="sun" aria-hidden="true"></div>
+    </main>
+</body>
+</html>
